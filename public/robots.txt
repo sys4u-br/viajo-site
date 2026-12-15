@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /privacidade
-Disallow: /termos
 Sitemap: https://viajo.app/sitemap.xml

@@ -22,7 +22,7 @@ npm run start
 
 Inclui landing page responsiva, metadata/Open Graph, favicon, `robots.txt`, sitemap, páginas provisórias de privacidade e termos, além dos assets de branding. Não inclui backend, autenticação, formulários, analytics, API ou download real.
 
-Os CTAs das lojas apontam para `#download` até que as URLs oficiais sejam confirmadas. O domínio `https://viajo.app` usado no metadata/sitemap é provisório e deve ser substituído pelo domínio publicado.
+Os CTAs das lojas apontam para `#download` até que as URLs oficiais sejam confirmadas. O domínio `https://viajo.app` usado no metadata, canonicals e sitemap é provisório e deve ser substituído pelo domínio publicado antes do lançamento.
 
 ## Conteúdo provisório
 
