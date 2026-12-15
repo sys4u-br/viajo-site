@@ -12,10 +12,10 @@
 ## Decisões
 - CSS global foi usado no lugar de Tailwind para manter a inicialização simples e reduzir dependências.
 - CTAs de loja apontam para `#download`; não foram simulados links reais.
-- O domínio `https://viajo.app` em metadata/canonicals/sitemap é placeholder e precisa ser substituído pelo domínio confirmado antes do lançamento.
+- O domínio público confirmado para metadata/canonicals/sitemap/robots é `https://somosviajo.com.br`.
 - Não foram criados backend, login, formulário, analytics ou integração API.
 
 ## Pendências
-- Confirmar domínio público, URLs da App Store/Google Play e textos jurídicos definitivos.
+- Confirmar URLs da App Store/Google Play e textos jurídicos definitivos.
 - Validar conteúdo e identidade visual com produto/design.
 - Substituir placeholders e revisar SEO social antes do lançamento.
