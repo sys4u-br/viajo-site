@@ -20,10 +20,10 @@ npm run start
 
 ## Escopo desta versão
 
-Inclui landing page responsiva, metadata/Open Graph, favicon, `robots.txt`, sitemap, páginas provisórias de privacidade e termos, além dos assets de branding. Não inclui backend, autenticação, formulários, analytics, API ou download real.
+Inclui landing page responsiva, metadata/Open Graph, favicon, `robots.txt`, sitemap, Política de Privacidade e Termos de Uso oficiais, além dos assets de branding. Não inclui backend, autenticação, formulários, analytics, API ou download real no site.
 
 Os CTAs das lojas apontam para `#download` até que as URLs oficiais sejam confirmadas. O domínio público configurado no metadata, canonicals, sitemap e robots é `https://somosviajo.com.br`.
 
-## Conteúdo provisório
+## Conteúdo e limites
 
-Não há depoimentos, números de usuários ou promessas de disponibilidade. As páginas legais e URLs de download estão explicitamente marcadas como provisórias.
+Não há depoimentos, números de usuários ou promessas de disponibilidade. As páginas legais refletem a versão vigente em 15 de dezembro de 2026 e foram redigidas com base na auditoria estática/local do código do app/API. A auditoria não comprova quais integrações estão habilitadas em produção, localização de provedores, retenção de backups, analytics/cookies, transferências internacionais ou SLA de exclusão externa. Revisão jurídica especializada continua recomendada.
