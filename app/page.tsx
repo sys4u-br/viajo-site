@@ -25,8 +25,68 @@ export default function Home() {
     <section className="section wrap" id="beneficios"><div className="section-intro"><p className="kicker"><span /> Feito para o seu ritmo</p><h2>Mais do que ir.<br /><em>É estar lá.</em></h2><p>O Viajô junta inspiração e memória em um só lugar, para que cada experiência tenha espaço para acontecer.</p></div><div className="feature-grid">{features.map((feature) => <article className="feature" key={feature.title}><div className="feature-icon">{feature.icon}</div><h3>{feature.title}</h3><p>{feature.text}</p></article>)}</div></section>
     <section className="experience"><div className="wrap experience-grid"><div className="phone-wrap"><div className="phone"><div className="phone-top"><span>9:41</span><span>● ●</span></div><div className="app-head"><b>Olá, viajante <span>✦</span></b><small>Pronto para descobrir?</small></div><div className="app-map"><span className="app-pin a">●</span><span className="app-pin b">●</span><span className="app-pin c">●</span><span className="app-curve">⌁</span></div><div className="app-section-title">Suas conquistas <span>Ver todas</span></div><div className="badges"><div>🏖️<small>Pé na areia</small></div><div>🍲<small>Sabores do Brasil</small></div><div>🧭<small>Primeiro rolê</small></div></div></div></div><div className="experience-copy"><p className="kicker light"><span /> A jornada é sua</p><h2>Um lugar para<br /><em>lembrar do caminho.</em></h2><p>Do primeiro check-in à próxima descoberta, o Viajô acompanha o que torna cada passeio só seu.</p><a className="button button-light" href="#download">Ver o app de perto <span>↗</span></a></div></div></section>
     <section className="section wrap" id="como-funciona"><div className="section-intro centered"><p className="kicker"><span /> Simples assim</p><h2>Comece por onde<br /><em>der vontade.</em></h2></div><div className="steps">{steps.map(([num,title,text]) => <article className="step" key={num}><strong>{num}</strong><h3>{title}</h3><p>{text}</p></article>)}</div></section>
-    <section className="download wrap" id="download"><div><p className="kicker"><span /> Em breve no seu bolso</p><h2>Seu próximo lugar<br />está <em>esperando.</em></h2><p>Os links oficiais para baixar o Viajô serão adicionados aqui quando estiverem disponíveis.</p></div><div className="store-buttons"><a className="store" href="#download"><span className="store-icon"></span><span><small>Em breve na</small><b>App Store</b></span></a><a className="store" href="#download"><span className="store-icon">▶</span><span><small>Disponível no</small><b>Google Play</b></span></a><small className="placeholder">[URLs de download provisórias]</small></div></section>
-    <section className="faq section wrap" id="faq"><div className="section-intro"><p className="kicker"><span /> Ficou curioso?</p><h2>Perguntas que<br /><em>fazem sentido.</em></h2></div><div className="faq-list">{faqs.map(([q,a]) => <details key={q}><summary>{q}<span>+</span></summary><p>{a}</p></details>)}</div></section>
-    <footer><div className="wrap footer-grid"><div><Image src="/branding/viajo-logo-full.png" alt="Viajô" className="footer-logo" width={462} height={192} /><p>Descobrir também é um jeito de<br />se encontrar.</p></div><div className="footer-links"><div><b>Viajô</b><a href="#beneficios">Sobre o app</a><a href="#como-funciona">Como funciona</a><a href="#download">Download</a></div><div><b>Informações</b><a href="#faq">Perguntas frequentes</a><a href="/privacidade">Privacidade</a><a href="/termos">Termos de uso</a></div></div></div><div className="wrap footer-bottom"><span>© 2026 Viajô. Conteúdo provisório até o lançamento oficial.</span><span>Feito para ir mais longe <b>✦</b></span></div></footer>
+    <section className="download" id="download">
+      <div className="wrap">
+        <div>
+          <p className="kicker"><span /> Em breve no seu bolso</p>
+          <h2>Seu próximo lugar<br />está <em>esperando.</em></h2>
+          <p>Os links oficiais para baixar o Viajô serão adicionados aqui quando estiverem disponíveis.</p>
+        </div>
+        <div className="store-buttons">
+          <a className="store" href="#download">
+            <span className="store-icon"></span>
+            <span><small>Em breve na</small><b>App Store</b></span>
+          </a>
+          <a className="store" href="#download">
+            <span className="store-icon">▶</span>
+            <span><small>Disponível no</small><b>Google Play</b></span>
+          </a>
+          <small className="placeholder">[URLs de download provisórias]</small>
+        </div>
+      </div>
+    </section>
+    <section className="faq section wrap" id="faq">
+      <div className="section-intro">
+        <p className="kicker"><span /> Ficou curioso?</p>
+        <h2>Perguntas que<br /><em>fazem sentido.</em></h2>
+      </div>
+      <div className="faq-list">
+        {faqs.map(([q,a]) => (
+          <details key={q}>
+            <summary>
+              {q}
+              <span>+</span>
+            </summary>
+            <p>{a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+    <footer>
+      <div className="wrap footer-grid">
+        <div>
+          <Image src="/branding/viajo-logo-full-white.png" alt="Viajô" className="footer-logo" width={462} height={192} />
+          <p>Descobrir também é um jeito de<br />se encontrar.</p>
+        </div>
+        <div className="footer-links">
+          <div>
+            <b>Viajô</b>
+            <a href="#beneficios">Sobre o app</a>
+            <a href="#como-funciona">Como funciona</a>
+            <a href="#download">Download</a>
+          </div>
+          <div>
+            <b>Informações</b>
+            <a href="#faq">Perguntas frequentes</a>
+            <a href="/privacidade">Privacidade</a>
+            <a href="/termos">Termos de uso</a>
+          </div>
+        </div>
+      </div>
+      <div className="wrap footer-bottom">
+        <span>© 2026 Viajô.</span>
+        <span>Feito para ir mais longe <b>✦</b></span>
+      </div>
+    </footer>
   </main>;
 }
