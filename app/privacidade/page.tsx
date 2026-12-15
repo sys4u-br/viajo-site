@@ -32,7 +32,7 @@ export default function Privacidade() {
         <li><strong>Recuperação de acesso:</strong> código enviado por serviço de e-mail (SMTP) para confirmar a recuperação de senha, quando solicitado.</li>
         <li><strong>Planejamento financeiro:</strong> nome da viagem, moeda, orçamento, despesas, descrição, valor, categoria e data.</li>
       </ul>
-      <p>Não é necessário enviar CPF para os recursos descritos nesta Política.</p>
+      <p>Não é necessário enviar documento de identificação para os recursos descritos nesta Política.</p>
 
       <h2>4. Finalidades e fontes</h2>
       <p>Os dados podem ser usados para criar e proteger a conta, autenticar o acesso, permitir o funcionamento dos recursos escolhidos, registrar visitas e preferências, exibir conteúdo conforme a visibilidade definida, viabilizar interações sociais, enviar notificações solicitadas, recuperar a conta, organizar o orçamento de viagens, prevenir fraude e manter a segurança e a operação do serviço.</p>
@@ -52,7 +52,7 @@ export default function Privacidade() {
 
       <h2>8. Seus direitos</h2>
       <p>Nos termos da LGPD e conforme aplicável, você pode solicitar confirmação da existência de tratamento, acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade, portabilidade, informação sobre compartilhamentos, revisão de decisões automatizadas quando cabível, revogação do consentimento e oposição nos casos previstos em lei. Também pode peticionar à Autoridade Nacional de Proteção de Dados.</p>
-      <p>Envie seu pedido para <a href="mailto:suporte@somosviajo.com.br">suporte@somosviajo.com.br</a>, informando o assunto e dados suficientes para localizarmos a solicitação. Poderemos pedir confirmação de identidade e responder dentro dos prazos legais aplicáveis. O atendimento não exige o envio de CPF.</p>
+      <p>Envie seu pedido para <a href="mailto:suporte@somosviajo.com.br">suporte@somosviajo.com.br</a>, informando o assunto e dados suficientes para localizarmos a solicitação. Poderemos pedir confirmação de identidade e responder dentro dos prazos legais aplicáveis. O atendimento não exige o envio de documento de identificação.</p>
 
       <h2>9. Menores de idade</h2>
       <p>O Viajô é destinado a pessoas com 18 anos ou mais e não é direcionado a menores. Se você entender que um menor forneceu dados pessoais, entre em contato pelo canal oficial para avaliarmos a situação e adotarmos as medidas cabíveis.</p>

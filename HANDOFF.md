@@ -26,3 +26,5 @@
 - Foram descritos com linguagem condicional os recursos e provedores confirmados no código: Google, Apple, Expo, armazenamento compatível com S3, SMTP e lojas quando aplicável.
 - A auditoria não comprova integrações habilitadas em produção, localização dos provedores, retenção de backups, analytics/cookies, transferências internacionais ou SLA de exclusão externa; os documentos não afirmam esses fatos.
 - Revisão jurídica especializada continua recomendada antes de tratar os documentos como conclusão jurídica definitiva.
+- O QA encontrou duas ocorrências literais de “CPF” na Política; ambas foram reformuladas como “documento de identificação”, sem alterar o CNPJ oficial.
+- Retenção, bases legais e fornecedores continuam sujeitos à revisão jurídica especializada antes do lançamento.
