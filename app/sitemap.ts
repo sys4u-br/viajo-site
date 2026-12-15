@@ -1,0 +1,2 @@
+import type { MetadataRoute } from 'next';
+export default function sitemap(): MetadataRoute.Sitemap { return [{ url: 'https://viajo.app', lastModified: new Date(), changeFrequency: 'monthly', priority: 1 }, { url: 'https://viajo.app/privacidade', lastModified: new Date(), changeFrequency: 'yearly', priority: 0.3 }, { url: 'https://viajo.app/termos', lastModified: new Date(), changeFrequency: 'yearly', priority: 0.3 }]; }
