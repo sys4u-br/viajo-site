@@ -47,7 +47,6 @@ export default function SegurancaInfantil() {
       <h2>7. Referência oficial</h2>
       <p>Estes padrões consideram a orientação do Google Play sobre <a href="https://support.google.com/googleplay/android-developer/answer/14747720?hl=pt-BR" target="_blank" rel="noreferrer">Child Safety Standards / CSAE</a>, incluindo a publicação de padrões contra abuso e exploração sexual infantil, o tratamento de CSAM, o cumprimento das leis de segurança infantil, o feedback dos usuários e a disponibilização de um ponto de contato de segurança infantil.</p>
 
-      <p className="legal-note"><strong>Limitação documentada:</strong> esta página registra o canal oficial por e-mail confirmado para o Viajô. A exigência do Google Play de um mecanismo de feedback acessível dentro do aplicativo deve ser validada separadamente; esta página não afirma que esse mecanismo já exista no app.</p>
     </main>
   );
 }
