@@ -28,3 +28,5 @@
 - Revisão jurídica especializada continua recomendada antes de tratar os documentos como conclusão jurídica definitiva.
 - O QA encontrou duas ocorrências literais de “CPF” na Política; ambas foram reformuladas como “documento de identificação”, sem alterar o CNPJ oficial.
 - Retenção, bases legais e fornecedores continuam sujeitos à revisão jurídica especializada antes do lançamento.
+- Criada `/seguranca-infantil`, atualizada em 30 de dezembro de 2026, com os padrões do Google Play sobre Child Safety Standards / CSAE: https://support.google.com/googleplay/android-developer/answer/14747720?hl=pt-BR. A página cobre tolerância zero a CSAE/CSAM, denúncia por e-mail, tratamento restrito, cooperação com autoridades, leis de segurança infantil e ponto de contato de Rodrigo Marineli Moreira.
+- Limitação importante: a orientação do Google Play exige mecanismo de feedback acessível dentro do app, mas a auditoria desta tarefa não comprovou um botão/atalho in-app. A existência desse mecanismo deve ser validada separadamente; a página declara apenas o canal confirmado `suporte@somosviajo.com.br` e não inventa moderação ou botão no app.

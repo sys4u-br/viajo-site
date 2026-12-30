@@ -80,6 +80,7 @@ export default function Home() {
             <a href="#faq">Perguntas frequentes</a>
             <a href="/privacidade">Privacidade</a>
             <a href="/termos">Termos de uso</a>
+            <a href="/seguranca-infantil">Segurança infantil</a>
           </div>
         </div>
       </div>
